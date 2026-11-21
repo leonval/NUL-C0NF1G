@@ -79,6 +79,14 @@ export let eggs = #{
 		enabled: SYSTEM.platform == "Linux",
 		templates: ["*.ini"]
     },
+    icons: #{
+		enabled: SYSTEM.platform == "Linux",
+		targets: #{
+		"google-material-power-settings-new.svg": "~/.local/share/icons/google-material-power-settings-new.svg",
+		"google-material-restart-alt.svg": "~/.local/share/icons/google-material-restart-alt.svg",
+		"google-material-timer-10-alt-1.svg": "~/.local/share/icons/google-material-timer-10-alt-1.svg",
+		},
+    },
 	kanatatray: #{
 		enabled: SYSTEM.platform == "Linux",
 		targets: "~/.config/kanata-tray",

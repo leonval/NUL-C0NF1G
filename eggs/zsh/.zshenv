@@ -36,6 +36,4 @@ export WEBAPI_MAZEN="$SECLISTS/Discovery/Web-Content/common-api-endpoints-mazen1
 export WEBCOMMON="$SECLISTS/Discovery/Web-Content/common.txt"
 export WEBPARAM="$SECLISTS/Discovery/Web-Content/burp-parameter-names.txt"
 
-for file in ~/.dotfiles/eggs/zsh/local.d/*.zsh(Nn); do
-    source "$file"
-done
+source ~/.dotfiles/eggs/zsh/local.d/env.zsh
