@@ -28,6 +28,9 @@ export let eggs = #{
 	rmpc: #{
 		targets: "~/.config/rmpc/",
 	},
+    tridactyl: #{
+		targets: "~/.config/tridactyl",
+    },
     wezterm: #{
 		targets: "~/.config/wezterm/",
 		templates: ["*.lua"],

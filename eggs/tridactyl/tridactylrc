@@ -1,0 +1,20 @@
+" General Settings
+set theme quake
+set tabclosepinned false
+
+" Binds
+unbind J
+unbind K
+unbind <C-f>
+unbind d
+unbind D
+
+" Make `gi` on GitHub take you to the search box
+bindurl ^https://github.com gi hint -!Jc [aria-label*="Search"]
+
+" Ignore sites
+blacklistadd web.whatsapp.com
+blacklistadd www.youtube.com
+
+" For syntax highlighting see https://github.com/tridactyl/vim-tridactyl
+" vim: set filetype=tridactyl
