@@ -52,6 +52,16 @@ function M.apply_to_config(config)
 		},
 		{
 			mods = "CTRL|SHIFT",
+			key = "u",
+			action = action.ScrollByPage(-0.5),
+		},
+		{
+			mods = "CTRL|SHIFT",
+			key = "d",
+			action = action.ScrollByPage(0.5),
+		},
+		{
+			mods = "CTRL|SHIFT",
 			key = "!",
 			action = action.MoveTab(0),
 		},

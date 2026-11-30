@@ -24,6 +24,7 @@ local keys = {
 		function()
 			Snacks.picker.files({
 				hidden = true,
+				exclude = { ".jj", ".deployed_cache", ".yolk_git" },
 				matcher = {
 					frecency = true,
 					history_bonus = true,
