@@ -15,6 +15,7 @@ bindurl ^https://github.com gi hint -!Jc [aria-label*="Search"]
 " Ignore sites
 blacklistadd web.whatsapp.com
 blacklistadd www.youtube.com
+blacklistadd docs.google.com
 
 " For syntax highlighting see https://github.com/tridactyl/vim-tridactyl
 " vim: set filetype=tridactyl
