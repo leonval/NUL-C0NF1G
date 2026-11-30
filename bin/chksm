@@ -1,0 +1,35 @@
+#!/usr/bin/env zsh
+set -euo pipefail
+
+if [[ $# -ne 2 ]]; then
+  print -u2 "Usage: ${0:t} <filename> <sha256[:hash]>"
+  exit 2
+fi
+
+local file="$1"
+# Strip leading "sha256:" if present and lowercase for safe comparison
+local expected="${2#sha256:}"
+expected="${expected:l}"
+
+if [[ ! -f "$file" ]]; then
+  print -u2 "Error: file not found: $file"
+  exit 2
+fi
+
+# Extract just the hex digest from `sha256sum` output
+local actual
+actual="$(sha256sum "$file" | awk '{print $1}')"
+actual="${actual:l}"
+
+# ANSI colors (using %F in zsh print -P)
+local green="%F{green}"
+local red="%F{red}"
+local reset="%f"
+
+if [[ "$actual" == "$expected" ]]; then
+  print -P "${green}✓ true${reset}"
+  exit 0
+else
+  print -P "${red}✗ false${reset}"
+  exit 1
+fi
