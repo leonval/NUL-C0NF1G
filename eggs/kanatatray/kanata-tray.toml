@@ -19,7 +19,8 @@ PRIMUS = 'PRIMUS.png'
 SECUNDUS = 'SECUNDUS.png'
 TERTIUS = 'TERTIUS.png'
 
-[presets.'kenkyo']
+[presets.'main']
 kanata_executable = 'kanata'
 kanata_config = '~/.dotfiles/config/kanata/kenkyo.kbd'
+extra_args = ['-c=~/.dotfiles/config/kanata/gaming.kbd', '-c=~/.dotfiles/config/kanata/gaming-shifted.kbd']
 autorun = true
