@@ -6,7 +6,7 @@ export VISUAL='nvim'
 export PAGER='moor'
 
 # bob
-. "$HOME/.local/share/bob/env/env.sh"
+[[ -r "$HOME/.local/share/bob/env/env.sh" ]] && . "$HOME/.local/share/bob/env/env.sh"
 
 # bun
 export BUN_INSTALL="$HOME/.bun"
@@ -16,7 +16,7 @@ export PATH="$BUN_INSTALL/bin:$PATH"
 export PATH="$HOME/go/bin/:$PATH"
 
 # laravel
-. "$HOME/.config/laravel-cli/env.sh"
+[[ -r "$HOME/.config/laravel-cli/env.sh" ]] && . "$HOME/.config/laravel-cli/env.sh"
 
 # rust
 export PATH="$HOME/.cargo/bin/:$PATH"
