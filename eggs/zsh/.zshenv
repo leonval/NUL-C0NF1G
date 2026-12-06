@@ -15,6 +15,9 @@ export PATH="$BUN_INSTALL/bin:$PATH"
 # go
 export PATH="$HOME/go/bin/:$PATH"
 
+# laravel
+. "$HOME/.config/laravel-cli/env.sh"
+
 # rust
 export PATH="$HOME/.cargo/bin/:$PATH"
 

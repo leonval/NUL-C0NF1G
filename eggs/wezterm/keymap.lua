@@ -52,43 +52,13 @@ function M.apply_to_config(config)
 		},
 		{
 			mods = "CTRL|SHIFT",
-			key = "u",
-			action = action.ScrollByPage(-0.5),
+			key = "<",
+			action = action.MoveTabRelative(-1),
 		},
 		{
 			mods = "CTRL|SHIFT",
-			key = "d",
-			action = action.ScrollByPage(0.5),
-		},
-		{
-			mods = "CTRL|SHIFT",
-			key = "!",
-			action = action.MoveTab(0),
-		},
-		{
-			mods = "CTRL|SHIFT",
-			key = "@",
-			action = action.MoveTab(1),
-		},
-		{
-			mods = "CTRL|SHIFT",
-			key = "#",
-			action = action.MoveTab(2),
-		},
-		{
-			mods = "CTRL|SHIFT",
-			key = "$",
-			action = action.MoveTab(3),
-		},
-		{
-			mods = "CTRL|SHIFT",
-			key = "%",
-			action = action.MoveTab(4),
-		},
-		{
-			mods = "CTRL|SHIFT",
-			key = "^",
-			action = action.MoveTab(5),
+			key = ">",
+			action = action.MoveTabRelative(1),
 		},
 		-- Text Navigation
 		{
@@ -108,6 +78,16 @@ function M.apply_to_config(config)
 			mods = "CTRL",
 			key = "RightArrow",
 			action = action.SendString("\x1bf"),
+		},
+		{
+			mods = "CTRL|SHIFT",
+			key = "u",
+			action = action.ScrollByPage(-0.5),
+		},
+		{
+			mods = "CTRL|SHIFT",
+			key = "d",
+			action = action.ScrollByPage(0.5),
 		},
 		-- Launcher
 		-- {
