@@ -1,27 +1,30 @@
 typeset -U path PATH # prevent duplicate path
 
-# general
+# General
 export EDITOR='nvim'
 export VISUAL='nvim'
 export PAGER='moor'
 
-# bob
+# Bob
 [[ -r "$HOME/.local/share/bob/env/env.sh" ]] && . "$HOME/.local/share/bob/env/env.sh"
 
-# bun
+# Bun
 export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
 
-# go
+# Go
 export PATH="$HOME/go/bin/:$PATH"
 
-# laravel
+# Hunk (https://hunk.dev)
+export PATH='/home/nnoel/.hunk/bin':"$PATH"
+
+# Laravel
 [[ -r "$HOME/.config/laravel-cli/env.sh" ]] && . "$HOME/.config/laravel-cli/env.sh"
 
-# rust
+# Rust
 export PATH="$HOME/.cargo/bin/:$PATH"
 
-# security list
+# Security list
 export PAYLOADS="/usr/share/payloads"
 export SECLISTS="$PAYLOADS/seclists"
 export PAYLOADSALLTHETHINGS="$PAYLOADS/payloadsallthethings"
